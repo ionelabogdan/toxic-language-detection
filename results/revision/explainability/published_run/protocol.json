@@ -1,0 +1,36 @@
+{
+  "method": "LIME-inspired local weighted ridge on native binary decision margins",
+  "model_seed": 42,
+  "explanation_seeds": [
+    101,
+    202,
+    303
+  ],
+  "max_fit_random_masks": 512,
+  "max_holdout_random_masks": 128,
+  "small_mask_spaces": "exhaustive enumeration up to 9 spans; 80/20 split if at least 3 spans",
+  "kernel_width": 0.25,
+  "ridge_alpha": 0.1,
+  "weight_normalization": "mean one on fit masks",
+  "top_k": 5,
+  "feature": "position-specific whitespace-delimited spans",
+  "gpu_fp16": true,
+  "batch_size": 8,
+  "max_length": 256,
+  "sample": "all 48 complementary cases from original fixed stratified review sample; no replacement",
+  "caveat": "Exploratory; no causal claims; coefficients are native margin units, not comparable across models; short texts may have no holdout; deletion can shift content into the Transformer truncation window.",
+  "versions": {
+    "torch": "2.4.1+cu121",
+    "numpy": "1.24.4",
+    "pandas": "2.0.3",
+    "scikit-learn": "1.3.2",
+    "transformers": "4.46.3",
+    "joblib": "1.4.2"
+  },
+  "input_hashes": {
+    "config.py": "84a7d40383d659dbe2dc14df4703eff9887fee84caa0ffd085c714d01a86b6bc",
+    "explain_complementary_errors.py": "5348031aae6c9da47bf419048654fdd166dce2f23d6dac769f81697e76d5991b",
+    "prepare_datasets.py": "b6fad8cfc0780b8190a24c87f776b5ad937624b4798eeca0ed229a271b52452d",
+    "review_sample": "8e2e78f33e067aa2c4c8c79f143f8e93fff23aa1d512de6d4c100262e2d9ec56"
+  }
+}

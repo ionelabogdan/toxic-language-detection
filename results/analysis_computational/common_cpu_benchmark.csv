@@ -1,0 +1,10 @@
+dataset,model,seed,device,threads,samples,repetitions,median_seconds,comments_per_second,peak_process_rss_bytes,baseline_process_rss_bytes,includes_preprocessing,batch_size,precision
+davidson,logistic_regression,42,CPU,4,1000,3,0.024284500000000264,41178.52951471058,147894272,130998272,True,1000,native sklearn dtype
+davidson,linear_svm,42,CPU,4,1000,3,0.02035750000000003,49121.945229031,147959808,130813952,True,1000,native sklearn dtype
+davidson,xlm_roberta,42,CPU,4,1000,3,46.67180920000001,21.426210321411748,1402220544,131497984,True,8,FP32
+jigsaw,logistic_regression,42,CPU,4,1000,3,0.08212529999999951,12176.51564134324,604454912,213557248,True,1000,native sklearn dtype
+jigsaw,linear_svm,42,CPU,4,1000,3,0.0782355999999993,12781.904912853088,605761536,214495232,True,1000,native sklearn dtype
+jigsaw,xlm_roberta,42,CPU,4,1000,3,199.60407180000004,5.00991783876024,1522180096,213716992,True,8,FP32
+combined,logistic_regression,42,CPU,4,1000,3,0.06416710000000059,15584.310339722238,294326272,154226688,True,1000,native sklearn dtype
+combined,linear_svm,42,CPU,4,1000,3,0.05742609999999981,17413.684718272758,292757504,154136576,True,1000,native sklearn dtype
+combined,xlm_roberta,42,CPU,4,1000,3,182.26180000000005,5.486613212423007,1493635072,156147712,True,8,FP32

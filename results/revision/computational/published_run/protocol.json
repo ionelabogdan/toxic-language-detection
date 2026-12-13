@@ -1,0 +1,26 @@
+{
+  "datasets": [
+    "davidson",
+    "jigsaw",
+    "combined"
+  ],
+  "models": [
+    "logistic_regression",
+    "linear_svm",
+    "xlm_roberta"
+  ],
+  "seeds": [
+    42,
+    123,
+    2026
+  ],
+  "threads": 4,
+  "transformer_batch_size": 8,
+  "transformer_interop_threads": 1,
+  "samples": 1000,
+  "repetitions": 10,
+  "warmups": 1,
+  "rss_sampling_seconds": 0.005,
+  "original_native_results_unchanged": true,
+  "note": "CPU FP32 prediction differences from saved native predictions are recorded, not silently discarded."
+}
