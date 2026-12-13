@@ -1,0 +1,40 @@
+{
+  "accuracy": 0.9462894628946289,
+  "balanced_accuracy": 0.9424178677469377,
+  "precision_toxic": 0.9866666666666667,
+  "recall_toxic": 0.9482503696402168,
+  "f1_toxic": 0.9670771550640864,
+  "f1_macro": 0.9106798456076828,
+  "average_precision": 0.9962807101857096,
+  "tn": 384,
+  "fp": 26,
+  "fn": 105,
+  "tp": 1924,
+  "signature": {
+    "dataset_sha256": "6f68fc0e1dd3f1aedc51550b76fc79134052a842c747376d02bee1b2830199f0",
+    "split_sha256": "f5b012208de6ea9bf98b3dd8907750b77d69b32edfc81a8bb88f741e429bccff",
+    "script_sha256": "cbda6285c217b9693ab28ecf984498c14ef136562b4a952ae5d1177557737e21",
+    "config_sha256": "68e4a69107fc6910a0d052a130512be3f7526deaedd1c3e4b0bf2a5cce17738e",
+    "sklearn": "1.3.2",
+    "python": "3.8.10",
+    "seed": 123,
+    "dataset": "davidson"
+  },
+  "model": "linear_svm",
+  "selected_C": 1.0,
+  "validation_f1_macro": 0.9027645941421736,
+  "n_train": 19507,
+  "n_validation": 2438,
+  "n_test": 2439,
+  "tfidf_features": 9804,
+  "tfidf_fit_seconds": 0.4200398999999999,
+  "selected_classifier_fit_seconds": 0.07015539999999998,
+  "selected_training_seconds": 0.4901952999999999,
+  "total_classifier_grid_fit_seconds": 0.36141290000000037,
+  "test_prediction_and_score_seconds": 0.0007576000000000249,
+  "class_weights": {
+    "0": 2.9754423428920074,
+    "1": 0.6009920512662518
+  },
+  "model_size_bytes": 1014881
+}
