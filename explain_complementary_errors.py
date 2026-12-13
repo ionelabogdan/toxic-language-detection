@@ -148,7 +148,7 @@ def main():
     import torch, joblib, gc
     from transformers import AutoTokenizer, AutoModelForSequenceClassification
     require(torch.cuda.is_available(),'CUDA required to reproduce original GPU precision')
-    out=cfg.RESULTS_DIR/'revision_2'/'explainability'/datetime.datetime.now().strftime('local_%Y%m%d_%H%M%S_%f')
+    out=cfg.RESULTS_DIR/'revision'/'explainability'/datetime.datetime.now().strftime('local_%Y%m%d_%H%M%S_%f')
     out.mkdir(parents=True,exist_ok=False)
     protocol=dict(method='LIME-inspired local weighted ridge on native binary decision margins', model_seed=SEED, explanation_seeds=EXPLAIN_SEEDS, max_fit_random_masks=N_FIT, max_holdout_random_masks=N_TEST, small_mask_spaces='exhaustive enumeration up to 9 spans; 80/20 split if at least 3 spans', kernel_width=WIDTH, ridge_alpha=ALPHA, weight_normalization='mean one on fit masks', top_k=TOP, feature='position-specific whitespace-delimited spans', gpu_fp16=True, batch_size=cfg.EVAL_BATCH_SIZE, max_length=cfg.MAX_LENGTH, sample='all 48 complementary cases from original fixed stratified review sample; no replacement', caveat='Exploratory; no causal claims; coefficients are native margin units, not comparable across models; short texts may have no holdout; deletion can shift content into the Transformer truncation window.', versions=dict(torch=str(torch.__version__),numpy=np.__version__,pandas=pd.__version__))
     protocol['versions'].update({p:md.version(p) for p in ('scikit-learn','transformers','joblib')})
