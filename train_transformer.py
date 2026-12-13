@@ -72,7 +72,7 @@ def longest(frame, per_class):
 
 def model_revision():
 
-    lock = cfg.CACHE_DIR / 'xlm_roberta_revision.json'
+    lock = cfg.CACHE_DIR / 'xlm_roberta.json'
     if lock.exists():
         saved = json.loads(lock.read_text(encoding='utf-8'))
         if saved['model_name'] != cfg.MODEL_NAME:
