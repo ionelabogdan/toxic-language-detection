@@ -251,7 +251,7 @@ def main():
     audit = preflight()
     stamp = time.strftime('%Y%m%d_%H%M%S')
     mode = 'audit' if args.check_only else 'cpu'
-    output = cfg.RESULTS_DIR / 'revision_2' / 'computational' / (mode + '_' + stamp)
+    output = cfg.RESULTS_DIR / 'revision' / 'computational' / (mode + '_' + stamp)
     output.mkdir(parents=True, exist_ok=False)
     save_json(output/'environment.json', info)
     save_csv(output/'original_run_audit.csv', audit)
