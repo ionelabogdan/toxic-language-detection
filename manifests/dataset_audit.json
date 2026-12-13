@@ -1,0 +1,118 @@
+{
+  "original_sources": {
+    "davidson": {
+      "total": 24783,
+      "non_toxic": 4163,
+      "toxic": 20620
+    },
+    "jigsaw": {
+      "total": 223549,
+      "non_toxic": 201081,
+      "toxic": 22468
+    }
+  },
+  "original_combined_audit": {
+    "original": {
+      "total": 84008,
+      "non_toxic": 42004,
+      "toxic": 42004
+    },
+    "exact_duplicate_rows": 0,
+    "matched_unique_source": 84008,
+    "ambiguous_matches": 0,
+    "unmatched": 0,
+    "original_labels_by_source": {
+      "davidson": {
+        "total": 21442,
+        "non_toxic": 822,
+        "toxic": 20620
+      },
+      "jigsaw": {
+        "total": 62566,
+        "non_toxic": 41182,
+        "toxic": 21384
+      }
+    },
+    "different_from_original_binary_rule": 0,
+    "different_from_harmonized_rule": 232
+  },
+  "jigsaw_label_changes": 1084,
+  "original_exact_duplicates": 0,
+  "excluded_by_reason_and_source": [
+    {
+      "source": "davidson",
+      "reason": "conflicting_normalized_labels",
+      "count": 33
+    },
+    {
+      "source": "davidson",
+      "reason": "duplicate_text_lr",
+      "count": 366
+    },
+    {
+      "source": "jigsaw",
+      "reason": "conflicting_normalized_labels",
+      "count": 96
+    },
+    {
+      "source": "jigsaw",
+      "reason": "duplicate_text_lr",
+      "count": 1407
+    },
+    {
+      "source": "jigsaw",
+      "reason": "empty_or_no_classical_token",
+      "count": 420
+    }
+  ],
+  "prepared_datasets": {
+    "davidson": {
+      "total": 24384,
+      "non_toxic": 4098,
+      "toxic": 20286
+    },
+    "jigsaw": {
+      "total": 221626,
+      "non_toxic": 199341,
+      "toxic": 22285
+    },
+    "combined": {
+      "total": 85142,
+      "non_toxic": 42571,
+      "toxic": 42571
+    }
+  },
+  "combined_by_source": {
+    "davidson": {
+      "total": 21149,
+      "non_toxic": 863,
+      "toxic": 20286
+    },
+    "jigsaw": {
+      "total": 63993,
+      "non_toxic": 41708,
+      "toxic": 22285
+    }
+  },
+  "cyrillic_character_rows_original": {
+    "davidson": 0,
+    "jigsaw": 449
+  },
+  "dataset_seed": 42,
+  "split_seeds": [
+    42,
+    123,
+    2026
+  ],
+  "split_ratios": [
+    0.8,
+    0.1,
+    0.1
+  ],
+  "source_sha256": {
+    "labeled_data.csv": "fcb8bc7c68120ae4af04a5b9acd58585513ede11e1548ebf36a5c2040b6f6281",
+    "jigsaw-toxic-comment-train.csv": "2acea3b6f0641a19c6c972e49c0a6dadddeca16aff3f0d5042a123a82221d898",
+    "combined_balanced_50_50.csv": "5118c71f46087a491236547a7ecab3dbe06429f65b75458fbfb10528cfd0b729"
+  },
+  "note": "Combined reuses source examples; datasets are separate experiments, not independent evidence. Cyrillic counts are not language identification."
+}

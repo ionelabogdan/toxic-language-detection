@@ -1,0 +1,529 @@
+{
+  "scripts": {
+    "config.py": {
+      "local_sha256": "84a7d40383d659dbe2dc14df4703eff9887fee84caa0ffd085c714d01a86b6bc",
+      "public_sha256": "17eabe941c247ef52264ee025f238b69793caef267d032ba5fc3d258d828757a"
+    },
+    "prepare_datasets.py": {
+      "local_sha256": "b6fad8cfc0780b8190a24c87f776b5ad937624b4798eeca0ed229a271b52452d",
+      "public_sha256": "56f1cc9c8ddb5a49229d1ac63e35c1964636f52c53393a8742201d7e69d14d2b"
+    },
+    "train_classical.py": {
+      "local_sha256": "cbda6285c217b9693ab28ecf984498c14ef136562b4a952ae5d1177557737e21",
+      "public_sha256": "d06b3d3c583de51d27e67643e2807c91bcaf750829f21bcbaed5b3317363a632"
+    },
+    "train_transformer.py": {
+      "local_sha256": "4405be827f456c569362da9a3c334338beb5de7234c905d59b86e139ed79e547",
+      "public_sha256": "853d3f2fad70f7a0522978d7116debf3de1e945ab04d4284acee7ca5787f79b8"
+    },
+    "analyse_results.py": {
+      "local_sha256": "e6eaefc17edf6c20948bf14a4525347de5a07df3b4e4b727c39ac5e5f9c341b3",
+      "public_sha256": "8e8c403b9326417354d68f4e4a1f18fcf44d7de4dd73d5e285978111918e7bb7"
+    },
+    "analyse_errors_prevalence.py": {
+      "local_sha256": "4d8aae32af3e72c3e6f6512087f2b59248185cdc326f4a691e755324526c8e30",
+      "public_sha256": "27c451bd8b2ec3d84d179bebf439e5806666d1eda13f707cdaff079fe011d317"
+    },
+    "benchmark_computational.py": {
+      "local_sha256": "96e1acbb2a6b9e0c9e2bda8b447027de76ebf33a3abd3110832d33afa9e9f9b8",
+      "public_sha256": "204a7cfd26de63f0bab8c90900d7eee2a3439565f019fcf1b862270b2c40ed38"
+    },
+    "benchmark_cpu_extended.py": {
+      "local_sha256": "bcf45ad1a0b8f1fdcd73449a160d0274dd8d6dd124b6b20c2ce8b6cd5549639c",
+      "public_sha256": "e80299e3136ef49f7909810b97de98f175cbc51a88efb09f555c807132708a11"
+    },
+    "explain_complementary_errors.py": {
+      "local_sha256": "5348031aae6c9da47bf419048654fdd166dce2f23d6dac769f81697e76d5991b",
+      "public_sha256": "4566bde9ac1508673d533e8b0856bf035c3d6381ee81304ad64ec307a1088f90"
+    },
+    "generate_publication_final.py": {
+      "local_sha256": "94bfff634b8d01bdd35dd4560ee81e071462c7c62c3eb9647c0141ae2069727c",
+      "public_sha256": "51a383c62a0097960764119da1358de026f6e008628e6e011b9b70ba41b9bbfc"
+    },
+    "generate_figure6_revision2_labeled.py": {
+      "local_sha256": "91c34748b7f566e7c4cde04e520ea1aff72d74477dc636765f109dd38f2c3122",
+      "public_sha256": "f90dd93bfb73f2c1d5ebdcb53a7c251e1781b120bbc728c6827775f2c1c4deba"
+    }
+  },
+  "original_runs": [
+    {
+      "dataset": "davidson",
+      "model": "logistic_regression",
+      "seed": 42,
+      "signature": {
+        "dataset_sha256": "6f68fc0e1dd3f1aedc51550b76fc79134052a842c747376d02bee1b2830199f0",
+        "split_sha256": "c3991c10f9a392d698f6ae351107652336cfcc414efd8328f300c36eb54fb69d",
+        "script_sha256": "cbda6285c217b9693ab28ecf984498c14ef136562b4a952ae5d1177557737e21",
+        "config_sha256": "68e4a69107fc6910a0d052a130512be3f7526deaedd1c3e4b0bf2a5cce17738e",
+        "sklearn": "1.3.2",
+        "python": "3.8.10",
+        "seed": 42,
+        "dataset": "davidson"
+      }
+    },
+    {
+      "dataset": "davidson",
+      "model": "linear_svm",
+      "seed": 42,
+      "signature": {
+        "dataset_sha256": "6f68fc0e1dd3f1aedc51550b76fc79134052a842c747376d02bee1b2830199f0",
+        "split_sha256": "c3991c10f9a392d698f6ae351107652336cfcc414efd8328f300c36eb54fb69d",
+        "script_sha256": "cbda6285c217b9693ab28ecf984498c14ef136562b4a952ae5d1177557737e21",
+        "config_sha256": "68e4a69107fc6910a0d052a130512be3f7526deaedd1c3e4b0bf2a5cce17738e",
+        "sklearn": "1.3.2",
+        "python": "3.8.10",
+        "seed": 42,
+        "dataset": "davidson"
+      }
+    },
+    {
+      "dataset": "davidson",
+      "model": "xlm_roberta",
+      "seed": 42,
+      "signature": {
+        "dataset_sha256": "6f68fc0e1dd3f1aedc51550b76fc79134052a842c747376d02bee1b2830199f0",
+        "split_sha256": "c3991c10f9a392d698f6ae351107652336cfcc414efd8328f300c36eb54fb69d",
+        "script_sha256": "4405be827f456c569362da9a3c334338beb5de7234c905d59b86e139ed79e547",
+        "config_sha256": "84a7d40383d659dbe2dc14df4703eff9887fee84caa0ffd085c714d01a86b6bc",
+        "data_loader_sha256": "cbda6285c217b9693ab28ecf984498c14ef136562b4a952ae5d1177557737e21",
+        "preprocessing_sha256": "b6fad8cfc0780b8190a24c87f776b5ad937624b4798eeca0ed229a271b52452d",
+        "model_name": "xlm-roberta-base",
+        "model_revision": "e73636d4f797dec63c3081bb6ed5c7b0bb3f2089",
+        "dataset": "davidson",
+        "seed": 42,
+        "python": "3.8.10",
+        "torch": "2.4.1+cu121",
+        "transformers": "4.46.3",
+        "datasets": "3.1.0",
+        "accelerate": "1.0.1",
+        "gpu": "NVIDIA GeForce RTX 3060 Laptop GPU"
+      }
+    },
+    {
+      "dataset": "davidson",
+      "model": "logistic_regression",
+      "seed": 123,
+      "signature": {
+        "dataset_sha256": "6f68fc0e1dd3f1aedc51550b76fc79134052a842c747376d02bee1b2830199f0",
+        "split_sha256": "f5b012208de6ea9bf98b3dd8907750b77d69b32edfc81a8bb88f741e429bccff",
+        "script_sha256": "cbda6285c217b9693ab28ecf984498c14ef136562b4a952ae5d1177557737e21",
+        "config_sha256": "68e4a69107fc6910a0d052a130512be3f7526deaedd1c3e4b0bf2a5cce17738e",
+        "sklearn": "1.3.2",
+        "python": "3.8.10",
+        "seed": 123,
+        "dataset": "davidson"
+      }
+    },
+    {
+      "dataset": "davidson",
+      "model": "linear_svm",
+      "seed": 123,
+      "signature": {
+        "dataset_sha256": "6f68fc0e1dd3f1aedc51550b76fc79134052a842c747376d02bee1b2830199f0",
+        "split_sha256": "f5b012208de6ea9bf98b3dd8907750b77d69b32edfc81a8bb88f741e429bccff",
+        "script_sha256": "cbda6285c217b9693ab28ecf984498c14ef136562b4a952ae5d1177557737e21",
+        "config_sha256": "68e4a69107fc6910a0d052a130512be3f7526deaedd1c3e4b0bf2a5cce17738e",
+        "sklearn": "1.3.2",
+        "python": "3.8.10",
+        "seed": 123,
+        "dataset": "davidson"
+      }
+    },
+    {
+      "dataset": "davidson",
+      "model": "xlm_roberta",
+      "seed": 123,
+      "signature": {
+        "dataset_sha256": "6f68fc0e1dd3f1aedc51550b76fc79134052a842c747376d02bee1b2830199f0",
+        "split_sha256": "f5b012208de6ea9bf98b3dd8907750b77d69b32edfc81a8bb88f741e429bccff",
+        "script_sha256": "4405be827f456c569362da9a3c334338beb5de7234c905d59b86e139ed79e547",
+        "config_sha256": "84a7d40383d659dbe2dc14df4703eff9887fee84caa0ffd085c714d01a86b6bc",
+        "data_loader_sha256": "cbda6285c217b9693ab28ecf984498c14ef136562b4a952ae5d1177557737e21",
+        "preprocessing_sha256": "b6fad8cfc0780b8190a24c87f776b5ad937624b4798eeca0ed229a271b52452d",
+        "model_name": "xlm-roberta-base",
+        "model_revision": "e73636d4f797dec63c3081bb6ed5c7b0bb3f2089",
+        "dataset": "davidson",
+        "seed": 123,
+        "python": "3.8.10",
+        "torch": "2.4.1+cu121",
+        "transformers": "4.46.3",
+        "datasets": "3.1.0",
+        "accelerate": "1.0.1",
+        "gpu": "NVIDIA GeForce RTX 3060 Laptop GPU"
+      }
+    },
+    {
+      "dataset": "davidson",
+      "model": "logistic_regression",
+      "seed": 2026,
+      "signature": {
+        "dataset_sha256": "6f68fc0e1dd3f1aedc51550b76fc79134052a842c747376d02bee1b2830199f0",
+        "split_sha256": "63f7b7402579cf616a3c1826cb7950cdb2cfc3c07ec041947e58fae16efc2028",
+        "script_sha256": "cbda6285c217b9693ab28ecf984498c14ef136562b4a952ae5d1177557737e21",
+        "config_sha256": "68e4a69107fc6910a0d052a130512be3f7526deaedd1c3e4b0bf2a5cce17738e",
+        "sklearn": "1.3.2",
+        "python": "3.8.10",
+        "seed": 2026,
+        "dataset": "davidson"
+      }
+    },
+    {
+      "dataset": "davidson",
+      "model": "linear_svm",
+      "seed": 2026,
+      "signature": {
+        "dataset_sha256": "6f68fc0e1dd3f1aedc51550b76fc79134052a842c747376d02bee1b2830199f0",
+        "split_sha256": "63f7b7402579cf616a3c1826cb7950cdb2cfc3c07ec041947e58fae16efc2028",
+        "script_sha256": "cbda6285c217b9693ab28ecf984498c14ef136562b4a952ae5d1177557737e21",
+        "config_sha256": "68e4a69107fc6910a0d052a130512be3f7526deaedd1c3e4b0bf2a5cce17738e",
+        "sklearn": "1.3.2",
+        "python": "3.8.10",
+        "seed": 2026,
+        "dataset": "davidson"
+      }
+    },
+    {
+      "dataset": "davidson",
+      "model": "xlm_roberta",
+      "seed": 2026,
+      "signature": {
+        "dataset_sha256": "6f68fc0e1dd3f1aedc51550b76fc79134052a842c747376d02bee1b2830199f0",
+        "split_sha256": "63f7b7402579cf616a3c1826cb7950cdb2cfc3c07ec041947e58fae16efc2028",
+        "script_sha256": "4405be827f456c569362da9a3c334338beb5de7234c905d59b86e139ed79e547",
+        "config_sha256": "84a7d40383d659dbe2dc14df4703eff9887fee84caa0ffd085c714d01a86b6bc",
+        "data_loader_sha256": "cbda6285c217b9693ab28ecf984498c14ef136562b4a952ae5d1177557737e21",
+        "preprocessing_sha256": "b6fad8cfc0780b8190a24c87f776b5ad937624b4798eeca0ed229a271b52452d",
+        "model_name": "xlm-roberta-base",
+        "model_revision": "e73636d4f797dec63c3081bb6ed5c7b0bb3f2089",
+        "dataset": "davidson",
+        "seed": 2026,
+        "python": "3.8.10",
+        "torch": "2.4.1+cu121",
+        "transformers": "4.46.3",
+        "datasets": "3.1.0",
+        "accelerate": "1.0.1",
+        "gpu": "NVIDIA GeForce RTX 3060 Laptop GPU"
+      }
+    },
+    {
+      "dataset": "jigsaw",
+      "model": "logistic_regression",
+      "seed": 42,
+      "signature": {
+        "dataset_sha256": "efb0270b3f843f33291aac9c6da963b4b52ead01bdc63e8b6133cdaa41bc04e5",
+        "split_sha256": "cfa21acff7728f33f6ae75e75dd9b057968873ed25d882f21cb07a21b3e14a25",
+        "script_sha256": "cbda6285c217b9693ab28ecf984498c14ef136562b4a952ae5d1177557737e21",
+        "config_sha256": "68e4a69107fc6910a0d052a130512be3f7526deaedd1c3e4b0bf2a5cce17738e",
+        "sklearn": "1.3.2",
+        "python": "3.8.10",
+        "seed": 42,
+        "dataset": "jigsaw"
+      }
+    },
+    {
+      "dataset": "jigsaw",
+      "model": "linear_svm",
+      "seed": 42,
+      "signature": {
+        "dataset_sha256": "efb0270b3f843f33291aac9c6da963b4b52ead01bdc63e8b6133cdaa41bc04e5",
+        "split_sha256": "cfa21acff7728f33f6ae75e75dd9b057968873ed25d882f21cb07a21b3e14a25",
+        "script_sha256": "cbda6285c217b9693ab28ecf984498c14ef136562b4a952ae5d1177557737e21",
+        "config_sha256": "68e4a69107fc6910a0d052a130512be3f7526deaedd1c3e4b0bf2a5cce17738e",
+        "sklearn": "1.3.2",
+        "python": "3.8.10",
+        "seed": 42,
+        "dataset": "jigsaw"
+      }
+    },
+    {
+      "dataset": "jigsaw",
+      "model": "xlm_roberta",
+      "seed": 42,
+      "signature": {
+        "dataset_sha256": "efb0270b3f843f33291aac9c6da963b4b52ead01bdc63e8b6133cdaa41bc04e5",
+        "split_sha256": "cfa21acff7728f33f6ae75e75dd9b057968873ed25d882f21cb07a21b3e14a25",
+        "script_sha256": "4405be827f456c569362da9a3c334338beb5de7234c905d59b86e139ed79e547",
+        "config_sha256": "84a7d40383d659dbe2dc14df4703eff9887fee84caa0ffd085c714d01a86b6bc",
+        "data_loader_sha256": "cbda6285c217b9693ab28ecf984498c14ef136562b4a952ae5d1177557737e21",
+        "preprocessing_sha256": "b6fad8cfc0780b8190a24c87f776b5ad937624b4798eeca0ed229a271b52452d",
+        "model_name": "xlm-roberta-base",
+        "model_revision": "e73636d4f797dec63c3081bb6ed5c7b0bb3f2089",
+        "dataset": "jigsaw",
+        "seed": 42,
+        "python": "3.8.10",
+        "torch": "2.4.1+cu121",
+        "transformers": "4.46.3",
+        "datasets": "3.1.0",
+        "accelerate": "1.0.1",
+        "gpu": "NVIDIA GeForce RTX 3060 Laptop GPU"
+      }
+    },
+    {
+      "dataset": "jigsaw",
+      "model": "logistic_regression",
+      "seed": 123,
+      "signature": {
+        "dataset_sha256": "efb0270b3f843f33291aac9c6da963b4b52ead01bdc63e8b6133cdaa41bc04e5",
+        "split_sha256": "62fb383c9e197038f8bc9179af316ae425fd819af93bed6440049cd5b33642fb",
+        "script_sha256": "cbda6285c217b9693ab28ecf984498c14ef136562b4a952ae5d1177557737e21",
+        "config_sha256": "68e4a69107fc6910a0d052a130512be3f7526deaedd1c3e4b0bf2a5cce17738e",
+        "sklearn": "1.3.2",
+        "python": "3.8.10",
+        "seed": 123,
+        "dataset": "jigsaw"
+      }
+    },
+    {
+      "dataset": "jigsaw",
+      "model": "linear_svm",
+      "seed": 123,
+      "signature": {
+        "dataset_sha256": "efb0270b3f843f33291aac9c6da963b4b52ead01bdc63e8b6133cdaa41bc04e5",
+        "split_sha256": "62fb383c9e197038f8bc9179af316ae425fd819af93bed6440049cd5b33642fb",
+        "script_sha256": "cbda6285c217b9693ab28ecf984498c14ef136562b4a952ae5d1177557737e21",
+        "config_sha256": "68e4a69107fc6910a0d052a130512be3f7526deaedd1c3e4b0bf2a5cce17738e",
+        "sklearn": "1.3.2",
+        "python": "3.8.10",
+        "seed": 123,
+        "dataset": "jigsaw"
+      }
+    },
+    {
+      "dataset": "jigsaw",
+      "model": "xlm_roberta",
+      "seed": 123,
+      "signature": {
+        "dataset_sha256": "efb0270b3f843f33291aac9c6da963b4b52ead01bdc63e8b6133cdaa41bc04e5",
+        "split_sha256": "62fb383c9e197038f8bc9179af316ae425fd819af93bed6440049cd5b33642fb",
+        "script_sha256": "4405be827f456c569362da9a3c334338beb5de7234c905d59b86e139ed79e547",
+        "config_sha256": "84a7d40383d659dbe2dc14df4703eff9887fee84caa0ffd085c714d01a86b6bc",
+        "data_loader_sha256": "cbda6285c217b9693ab28ecf984498c14ef136562b4a952ae5d1177557737e21",
+        "preprocessing_sha256": "b6fad8cfc0780b8190a24c87f776b5ad937624b4798eeca0ed229a271b52452d",
+        "model_name": "xlm-roberta-base",
+        "model_revision": "e73636d4f797dec63c3081bb6ed5c7b0bb3f2089",
+        "dataset": "jigsaw",
+        "seed": 123,
+        "python": "3.8.10",
+        "torch": "2.4.1+cu121",
+        "transformers": "4.46.3",
+        "datasets": "3.1.0",
+        "accelerate": "1.0.1",
+        "gpu": "NVIDIA GeForce RTX 3060 Laptop GPU"
+      }
+    },
+    {
+      "dataset": "jigsaw",
+      "model": "logistic_regression",
+      "seed": 2026,
+      "signature": {
+        "dataset_sha256": "efb0270b3f843f33291aac9c6da963b4b52ead01bdc63e8b6133cdaa41bc04e5",
+        "split_sha256": "61943bb9fdf5cb70ce989b6e4aaf5e8ee43e354f116774d3018a97efd0766a97",
+        "script_sha256": "cbda6285c217b9693ab28ecf984498c14ef136562b4a952ae5d1177557737e21",
+        "config_sha256": "68e4a69107fc6910a0d052a130512be3f7526deaedd1c3e4b0bf2a5cce17738e",
+        "sklearn": "1.3.2",
+        "python": "3.8.10",
+        "seed": 2026,
+        "dataset": "jigsaw"
+      }
+    },
+    {
+      "dataset": "jigsaw",
+      "model": "linear_svm",
+      "seed": 2026,
+      "signature": {
+        "dataset_sha256": "efb0270b3f843f33291aac9c6da963b4b52ead01bdc63e8b6133cdaa41bc04e5",
+        "split_sha256": "61943bb9fdf5cb70ce989b6e4aaf5e8ee43e354f116774d3018a97efd0766a97",
+        "script_sha256": "cbda6285c217b9693ab28ecf984498c14ef136562b4a952ae5d1177557737e21",
+        "config_sha256": "68e4a69107fc6910a0d052a130512be3f7526deaedd1c3e4b0bf2a5cce17738e",
+        "sklearn": "1.3.2",
+        "python": "3.8.10",
+        "seed": 2026,
+        "dataset": "jigsaw"
+      }
+    },
+    {
+      "dataset": "jigsaw",
+      "model": "xlm_roberta",
+      "seed": 2026,
+      "signature": {
+        "dataset_sha256": "efb0270b3f843f33291aac9c6da963b4b52ead01bdc63e8b6133cdaa41bc04e5",
+        "split_sha256": "61943bb9fdf5cb70ce989b6e4aaf5e8ee43e354f116774d3018a97efd0766a97",
+        "script_sha256": "4405be827f456c569362da9a3c334338beb5de7234c905d59b86e139ed79e547",
+        "config_sha256": "84a7d40383d659dbe2dc14df4703eff9887fee84caa0ffd085c714d01a86b6bc",
+        "data_loader_sha256": "cbda6285c217b9693ab28ecf984498c14ef136562b4a952ae5d1177557737e21",
+        "preprocessing_sha256": "b6fad8cfc0780b8190a24c87f776b5ad937624b4798eeca0ed229a271b52452d",
+        "model_name": "xlm-roberta-base",
+        "model_revision": "e73636d4f797dec63c3081bb6ed5c7b0bb3f2089",
+        "dataset": "jigsaw",
+        "seed": 2026,
+        "python": "3.8.10",
+        "torch": "2.4.1+cu121",
+        "transformers": "4.46.3",
+        "datasets": "3.1.0",
+        "accelerate": "1.0.1",
+        "gpu": "NVIDIA GeForce RTX 3060 Laptop GPU"
+      }
+    },
+    {
+      "dataset": "combined",
+      "model": "logistic_regression",
+      "seed": 42,
+      "signature": {
+        "dataset_sha256": "72c88dc4b4a076fc3c22df68d7bd83dd32854df082e4e7f83dac53daff20a4e5",
+        "split_sha256": "bc5ce849ce9af8d0979966d70169963d26c44e8fe20e77568172b873dcdeb7ca",
+        "script_sha256": "cbda6285c217b9693ab28ecf984498c14ef136562b4a952ae5d1177557737e21",
+        "config_sha256": "68e4a69107fc6910a0d052a130512be3f7526deaedd1c3e4b0bf2a5cce17738e",
+        "sklearn": "1.3.2",
+        "python": "3.8.10",
+        "seed": 42,
+        "dataset": "combined"
+      }
+    },
+    {
+      "dataset": "combined",
+      "model": "linear_svm",
+      "seed": 42,
+      "signature": {
+        "dataset_sha256": "72c88dc4b4a076fc3c22df68d7bd83dd32854df082e4e7f83dac53daff20a4e5",
+        "split_sha256": "bc5ce849ce9af8d0979966d70169963d26c44e8fe20e77568172b873dcdeb7ca",
+        "script_sha256": "cbda6285c217b9693ab28ecf984498c14ef136562b4a952ae5d1177557737e21",
+        "config_sha256": "68e4a69107fc6910a0d052a130512be3f7526deaedd1c3e4b0bf2a5cce17738e",
+        "sklearn": "1.3.2",
+        "python": "3.8.10",
+        "seed": 42,
+        "dataset": "combined"
+      }
+    },
+    {
+      "dataset": "combined",
+      "model": "xlm_roberta",
+      "seed": 42,
+      "signature": {
+        "dataset_sha256": "72c88dc4b4a076fc3c22df68d7bd83dd32854df082e4e7f83dac53daff20a4e5",
+        "split_sha256": "bc5ce849ce9af8d0979966d70169963d26c44e8fe20e77568172b873dcdeb7ca",
+        "script_sha256": "4405be827f456c569362da9a3c334338beb5de7234c905d59b86e139ed79e547",
+        "config_sha256": "84a7d40383d659dbe2dc14df4703eff9887fee84caa0ffd085c714d01a86b6bc",
+        "data_loader_sha256": "cbda6285c217b9693ab28ecf984498c14ef136562b4a952ae5d1177557737e21",
+        "preprocessing_sha256": "b6fad8cfc0780b8190a24c87f776b5ad937624b4798eeca0ed229a271b52452d",
+        "model_name": "xlm-roberta-base",
+        "model_revision": "e73636d4f797dec63c3081bb6ed5c7b0bb3f2089",
+        "dataset": "combined",
+        "seed": 42,
+        "python": "3.8.10",
+        "torch": "2.4.1+cu121",
+        "transformers": "4.46.3",
+        "datasets": "3.1.0",
+        "accelerate": "1.0.1",
+        "gpu": "NVIDIA GeForce RTX 3060 Laptop GPU"
+      }
+    },
+    {
+      "dataset": "combined",
+      "model": "logistic_regression",
+      "seed": 123,
+      "signature": {
+        "dataset_sha256": "72c88dc4b4a076fc3c22df68d7bd83dd32854df082e4e7f83dac53daff20a4e5",
+        "split_sha256": "e491b2657b00fdddfa5127b724add5752a5005f888b2260f5ec6776102ef33e6",
+        "script_sha256": "cbda6285c217b9693ab28ecf984498c14ef136562b4a952ae5d1177557737e21",
+        "config_sha256": "68e4a69107fc6910a0d052a130512be3f7526deaedd1c3e4b0bf2a5cce17738e",
+        "sklearn": "1.3.2",
+        "python": "3.8.10",
+        "seed": 123,
+        "dataset": "combined"
+      }
+    },
+    {
+      "dataset": "combined",
+      "model": "linear_svm",
+      "seed": 123,
+      "signature": {
+        "dataset_sha256": "72c88dc4b4a076fc3c22df68d7bd83dd32854df082e4e7f83dac53daff20a4e5",
+        "split_sha256": "e491b2657b00fdddfa5127b724add5752a5005f888b2260f5ec6776102ef33e6",
+        "script_sha256": "cbda6285c217b9693ab28ecf984498c14ef136562b4a952ae5d1177557737e21",
+        "config_sha256": "68e4a69107fc6910a0d052a130512be3f7526deaedd1c3e4b0bf2a5cce17738e",
+        "sklearn": "1.3.2",
+        "python": "3.8.10",
+        "seed": 123,
+        "dataset": "combined"
+      }
+    },
+    {
+      "dataset": "combined",
+      "model": "xlm_roberta",
+      "seed": 123,
+      "signature": {
+        "dataset_sha256": "72c88dc4b4a076fc3c22df68d7bd83dd32854df082e4e7f83dac53daff20a4e5",
+        "split_sha256": "e491b2657b00fdddfa5127b724add5752a5005f888b2260f5ec6776102ef33e6",
+        "script_sha256": "4405be827f456c569362da9a3c334338beb5de7234c905d59b86e139ed79e547",
+        "config_sha256": "84a7d40383d659dbe2dc14df4703eff9887fee84caa0ffd085c714d01a86b6bc",
+        "data_loader_sha256": "cbda6285c217b9693ab28ecf984498c14ef136562b4a952ae5d1177557737e21",
+        "preprocessing_sha256": "b6fad8cfc0780b8190a24c87f776b5ad937624b4798eeca0ed229a271b52452d",
+        "model_name": "xlm-roberta-base",
+        "model_revision": "e73636d4f797dec63c3081bb6ed5c7b0bb3f2089",
+        "dataset": "combined",
+        "seed": 123,
+        "python": "3.8.10",
+        "torch": "2.4.1+cu121",
+        "transformers": "4.46.3",
+        "datasets": "3.1.0",
+        "accelerate": "1.0.1",
+        "gpu": "NVIDIA GeForce RTX 3060 Laptop GPU"
+      }
+    },
+    {
+      "dataset": "combined",
+      "model": "logistic_regression",
+      "seed": 2026,
+      "signature": {
+        "dataset_sha256": "72c88dc4b4a076fc3c22df68d7bd83dd32854df082e4e7f83dac53daff20a4e5",
+        "split_sha256": "189b493fe74e0d14e1b4dbea63b3988b365df32dcf48f44363f555d1a0371453",
+        "script_sha256": "cbda6285c217b9693ab28ecf984498c14ef136562b4a952ae5d1177557737e21",
+        "config_sha256": "68e4a69107fc6910a0d052a130512be3f7526deaedd1c3e4b0bf2a5cce17738e",
+        "sklearn": "1.3.2",
+        "python": "3.8.10",
+        "seed": 2026,
+        "dataset": "combined"
+      }
+    },
+    {
+      "dataset": "combined",
+      "model": "linear_svm",
+      "seed": 2026,
+      "signature": {
+        "dataset_sha256": "72c88dc4b4a076fc3c22df68d7bd83dd32854df082e4e7f83dac53daff20a4e5",
+        "split_sha256": "189b493fe74e0d14e1b4dbea63b3988b365df32dcf48f44363f555d1a0371453",
+        "script_sha256": "cbda6285c217b9693ab28ecf984498c14ef136562b4a952ae5d1177557737e21",
+        "config_sha256": "68e4a69107fc6910a0d052a130512be3f7526deaedd1c3e4b0bf2a5cce17738e",
+        "sklearn": "1.3.2",
+        "python": "3.8.10",
+        "seed": 2026,
+        "dataset": "combined"
+      }
+    },
+    {
+      "dataset": "combined",
+      "model": "xlm_roberta",
+      "seed": 2026,
+      "signature": {
+        "dataset_sha256": "72c88dc4b4a076fc3c22df68d7bd83dd32854df082e4e7f83dac53daff20a4e5",
+        "split_sha256": "189b493fe74e0d14e1b4dbea63b3988b365df32dcf48f44363f555d1a0371453",
+        "script_sha256": "4405be827f456c569362da9a3c334338beb5de7234c905d59b86e139ed79e547",
+        "config_sha256": "84a7d40383d659dbe2dc14df4703eff9887fee84caa0ffd085c714d01a86b6bc",
+        "data_loader_sha256": "cbda6285c217b9693ab28ecf984498c14ef136562b4a952ae5d1177557737e21",
+        "preprocessing_sha256": "b6fad8cfc0780b8190a24c87f776b5ad937624b4798eeca0ed229a271b52452d",
+        "model_name": "xlm-roberta-base",
+        "model_revision": "e73636d4f797dec63c3081bb6ed5c7b0bb3f2089",
+        "dataset": "combined",
+        "seed": 2026,
+        "python": "3.8.10",
+        "torch": "2.4.1+cu121",
+        "transformers": "4.46.3",
+        "datasets": "3.1.0",
+        "accelerate": "1.0.1",
+        "gpu": "NVIDIA GeForce RTX 3060 Laptop GPU"
+      }
+    }
+  ],
+  "original_review_sample_sha256": "8e2e78f33e067aa2c4c8c79f143f8e93fff23aa1d512de6d4c100262e2d9ec56",
+  "note": "Original signatures retained. Public script and sanitized metadata hashes differ by design; historical classical configuration hashes do not match the current configuration. No training results or partition assignments changed."
+}
